@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FoliTY open-source components"
+type: software
+authors:
+  - name: TYStudio
+    email: tystudiojp@gmail.com
+version: "1.0.0"
+date-released: 2026-12-02
+license:
+  - MPL-2.0
+  - PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/TYStudio-JP/FoliTY"
+keywords:
+  - Microsoft Publisher
+  - .pub
+  - file format
+  - digital preservation

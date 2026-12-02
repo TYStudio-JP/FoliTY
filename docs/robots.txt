@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tystudio-jp.github.io/FoliTY/sitemap.xml

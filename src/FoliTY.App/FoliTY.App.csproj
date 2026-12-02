@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>FoliTY</AssemblyName>
+    <RootNamespace>FoliTY.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\folity.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.0" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FoliTY.Editor\FoliTY.Editor.csproj" />
+  </ItemGroup>
+
+  <!-- License documents shipped next to the program (required by the MIT and MPL-2.0 licenses of included components). -->
+  <ItemGroup>
+    <!-- Present in the official build; a build from the public source has no legal\ folder and shows the license
+         texts from LICENSES\ instead. -->
+    <None Include="..\..\legal\THIRD-PARTY-NOTICES.txt" Condition="Exists('..\..\legal\THIRD-PARTY-NOTICES.txt')" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="legal\%(Filename)%(Extension)" />
+    <None Include="..\..\legal\SOURCE-OFFER.txt" Condition="Exists('..\..\legal\SOURCE-OFFER.txt')" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="legal\%(Filename)%(Extension)" />
+    <None Include="..\..\legal\EULA.md" Condition="Exists('..\..\legal\EULA.md')" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="legal\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Ui\Locales\*.json" LogicalName="FoliTY.App.Ui.Locales.%(Filename).json" />
+  </ItemGroup>
+
+  <ItemGroup>
+  </ItemGroup>
+
+</Project>

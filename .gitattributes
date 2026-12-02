@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.cs diff=csharp
+*.pub binary
+*.png binary

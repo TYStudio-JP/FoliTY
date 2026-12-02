@@ -1,0 +1,25 @@
+name: File FoliTY gets wrong
+description: A Publisher file that is read or drawn incorrectly
+labels: [file]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Which page and which object, and what it should look like. A screenshot from Publisher helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Publisher version that saved the file (if known)
+  - type: dropdown
+    id: share
+    attributes:
+      label: Can you share the file?
+      options:
+        - Attached here (I have the right to share it and it contains nothing confidential)
+        - I can send it privately by email to tystudiojp@gmail.com
+        - No
+    validations:
+      required: true

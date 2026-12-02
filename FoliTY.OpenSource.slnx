@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/FoliTY.PubFormat/FoliTY.PubFormat.csproj" />
+  <Project Path="tests/FoliTY.PubFormat.Tests/FoliTY.PubFormat.Tests.csproj" />
+  <Project Path="src/FoliTY.Render/FoliTY.Render.csproj" />
+  <Project Path="src/FoliTY.Editor/FoliTY.Editor.csproj" />
+  <Project Path="src/FoliTY.App/FoliTY.App.csproj" />
+  <Project Path="src/FoliTY.Pdf/FoliTY.Pdf.csproj" />
+  <Project Path="tests/FoliTY.Render.Tests/FoliTY.Render.Tests.csproj" />
+</Solution>

@@ -1,0 +1,56 @@
+/* FoliTY website. TYStudio colours: orange #ED7E3A, blue #4375F4, navy #091020. */
+:root{--navy:#091020;--navy2:#111b33;--blue:#4375F4;--blue2:#2f5fdb;--orange:#ED7E3A;--ink:#1d2129;--ink2:#545b66;--paper:#ffffff;--soft:#f5f6f9;--line:#e3e6ec;--r:14px}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ebf1;--ink2:#a6adbb;--paper:#0d1424;--soft:#131c31;--line:#243049}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Hiragino Sans","Yu Gothic UI",sans-serif;color:var(--ink);background:var(--paper)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--blue)}
+img{max-width:100%;height:auto}
+.top{background:var(--navy);position:sticky;top:0;z-index:5;border-bottom:1px solid rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand img{display:block;height:28px;width:auto}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:650;border-radius:999px;padding:12px 22px;transition:background .15s,transform .15s,box-shadow .15s}
+.btn:hover{background:var(--blue2);transform:translateY(-1px);box-shadow:0 8px 24px rgba(67,117,244,.35)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn.small{padding:8px 16px;font-size:15px}
+.btn.big{font-size:19px;padding:16px 30px}
+.btn.ghost{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,rgba(67,117,244,.28),transparent 60%),radial-gradient(900px 400px at 0% 0%,rgba(237,126,58,.18),transparent 55%),var(--navy);color:#fff;text-align:center;padding:72px 0 0}
+.hero h1{font-size:clamp(32px,5.2vw,56px);line-height:1.12;letter-spacing:-.02em;margin:0 auto 18px;max-width:18ch}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:#c7cfdd;max-width:46em;margin:0 auto 10px}
+.hero .free{color:#fff;font-weight:600;margin:0 0 28px}
+.hero .note{color:#8e99ad;font-size:14px;margin-top:14px}
+.hero.guide{padding-bottom:56px}
+.shot{margin-top:44px;position:relative;top:40px}
+.shot img{display:block;margin:0 auto;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+main>section:not(.hero){padding:40px 20px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding-top:110px!important}
+.features>div{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.features h2{font-size:20px;margin:0 0 8px}
+.features>div:nth-child(1) h2{color:var(--orange)}
+.features>div:nth-child(2) h2,.features>div:nth-child(3) h2{color:var(--blue)}
+.features p{margin:0;color:var(--ink2)}
+h2{font-size:28px;letter-spacing:-.01em}
+.how ol{counter-reset:s;list-style:none;padding:0;display:grid;gap:14px;max-width:760px}
+.how li{counter-increment:s;position:relative;padding:14px 18px 14px 62px;background:var(--soft);border:1px solid var(--line);border-radius:var(--r)}
+.how li::before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:grid;place-items:center}
+.prose{max-width:760px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0;max-width:820px}
+.faq summary{cursor:pointer;font-weight:650;padding:12px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--blue);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 14px;color:var(--ink2)}
+.guides nav{display:flex;flex-wrap:wrap;gap:10px}
+.guides a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;background:var(--soft)}
+.support{text-align:center}
+.support p{font-size:19px}
+footer{background:var(--navy);color:#8e99ad;font-size:14px;padding:36px 0 44px}
+footer a{color:#c7cfdd;text-decoration:none;margin-right:16px}
+footer a:hover{color:#fff}
+footer a[aria-current]{color:#fff;font-weight:700}
+footer nav{margin-bottom:14px;display:flex;flex-wrap:wrap;row-gap:6px}
+.tm{margin:6px 0 0}
+@media (max-width:640px){.hero{padding-top:44px}.top .wrap{height:56px}.shot{top:24px}.features{padding-top:80px!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

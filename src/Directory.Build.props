@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Product>FoliTY</Product>
+    <Company>TYStudio</Company>
+    <Authors>TYStudio</Authors>
+    <Copyright>© 2026 TYStudio</Copyright>
+    <Deterministic>true</Deterministic>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <PackageProjectUrl>https://github.com/TYStudio-JP/FoliTY</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/TYStudio-JP/FoliTY</RepositoryUrl>
+  </PropertyGroup>
+</Project>
